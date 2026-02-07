@@ -1,0 +1,10 @@
+# Python Temporäre Dateien
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Systemdateien
+.DS_Store
+
+# Reports (werden lokal generiert)
+reports/
